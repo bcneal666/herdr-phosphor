@@ -1,0 +1,748 @@
+{
+  "programs": {
+    "agent": {
+      "icon": "icons-green/agent.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "amp": {
+      "icon": "icons-green/amp.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "ansible": {
+      "icon": "icons-green/ansible.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "antigravity": {
+      "icon": "icons-green/antigravity.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "apt": {
+      "icon": "icons-green/apt.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "astro": {
+      "icon": "icons-green/astro.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "biome": {
+      "icon": "icons-green/biome.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "brew": {
+      "icon": "icons-green/brew.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "bun": {
+      "icon": "icons-green/bun.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "caddy": {
+      "icon": "icons-green/caddy.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "cargo": {
+      "icon": "icons-green/cargo.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "claude": {
+      "icon": "icons-green/claude.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "cmake": {
+      "icon": "icons-green/cmake.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "codex": {
+      "icon": "icons-green/codex.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "command-code": {
+      "icon": "icons-green/command-code.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "composer": {
+      "icon": "icons-green/composer.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "copilot": {
+      "icon": "icons-green/copilot.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "crush": {
+      "icon": "icons-green/crush.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "curl": {
+      "icon": "icons-green/curl.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "cursor": {
+      "icon": "icons-green/cursor.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "dart": {
+      "icon": "icons-green/dart.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "deno": {
+      "icon": "icons-green/deno.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "django-admin": {
+      "icon": "icons-green/django-admin.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "dnf": {
+      "icon": "icons-green/dnf.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "docker": {
+      "icon": "icons-green/docker.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "dotnet": {
+      "icon": "icons-green/dotnet.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "dsh-tui": {
+      "icon": "icons-green/dsh-tui.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "electron": {
+      "icon": "icons-green/electron.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "emacs": {
+      "icon": "icons-green/emacs.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "erl": {
+      "icon": "icons-green/erl.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "esbuild": {
+      "icon": "icons-green/esbuild.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "eslint": {
+      "icon": "icons-green/eslint.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "expo": {
+      "icon": "icons-green/expo.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "fastapi": {
+      "icon": "icons-green/fastapi.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "ffmpeg": {
+      "icon": "icons-green/ffmpeg.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "flask": {
+      "icon": "icons-green/flask.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "flutter": {
+      "icon": "icons-green/flutter.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "fly": {
+      "icon": "icons-green/fly.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "gcloud": {
+      "icon": "icons-green/gcloud.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "gemini": {
+      "icon": "icons-green/gemini.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "gh": {
+      "icon": "icons-green/gh.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "ghci": {
+      "icon": "icons-green/ghci.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "git": {
+      "icon": "icons-green/git.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "glab": {
+      "icon": "icons-green/glab.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "go": {
+      "icon": "icons-green/go.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "goose": {
+      "icon": "icons-green/goose.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "gradle": {
+      "icon": "icons-green/gradle.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "grok": {
+      "icon": "icons-green/grok.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "helm": {
+      "icon": "icons-green/helm.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "hermes": {
+      "icon": "icons-green/hermes.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "htop": {
+      "icon": "icons-green/htop.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "hx": {
+      "icon": "icons-green/hx.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "iex": {
+      "icon": "icons-green/iex.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "java": {
+      "icon": "icons-green/java.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "jest": {
+      "icon": "icons-green/jest.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "julia": {
+      "icon": "icons-green/julia.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "jupyter": {
+      "icon": "icons-green/jupyter.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "kimi": {
+      "icon": "icons-green/kimi.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "kiro": {
+      "icon": "icons-green/kiro.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "kotlin": {
+      "icon": "icons-green/kotlin.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "kubectl": {
+      "icon": "icons-green/kubectl.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "lazygit": {
+      "icon": "icons-green/lazygit.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "less": {
+      "icon": "icons-green/less.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "lua": {
+      "icon": "icons-green/lua.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "make": {
+      "icon": "icons-green/make.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "mastracode": {
+      "icon": "icons-green/mastracode.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "mongosh": {
+      "icon": "icons-green/mongosh.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "muse": {
+      "icon": "icons-green/muse.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "mvn": {
+      "icon": "icons-green/mvn.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "mysql": {
+      "icon": "icons-green/mysql.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "nano": {
+      "icon": "icons-green/nano.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "netlify": {
+      "icon": "icons-green/netlify.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "next": {
+      "icon": "icons-green/next.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "nginx": {
+      "icon": "icons-green/nginx.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "nix": {
+      "icon": "icons-green/nix.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "node": {
+      "icon": "icons-green/node.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "npm": {
+      "icon": "icons-green/npm.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "nuxt": {
+      "icon": "icons-green/nuxt.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "nvim": {
+      "icon": "icons-green/nvim.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "ocaml": {
+      "icon": "icons-green/ocaml.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "ollama": {
+      "icon": "icons-green/ollama.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "omp": {
+      "icon": "icons-green/omp.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "opencode": {
+      "icon": "icons-green/opencode.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "pacman": {
+      "icon": "icons-green/pacman.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "perl": {
+      "icon": "icons-green/perl.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "php": {
+      "icon": "icons-green/php.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "pi": {
+      "icon": "icons-green/pi.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "pig": {
+      "icon": "icons-green/pig.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "pnpm": {
+      "icon": "icons-green/pnpm.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "podman": {
+      "icon": "icons-green/podman.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "poetry": {
+      "icon": "icons-green/poetry.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "prettier": {
+      "icon": "icons-green/prettier.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "prime-agent": {
+      "icon": "icons-green/prime-agent.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "prisma": {
+      "icon": "icons-green/prisma.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "program": {
+      "icon": "icons-green/program.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "psql": {
+      "icon": "icons-green/psql.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "pytest": {
+      "icon": "icons-green/pytest.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "python": {
+      "icon": "icons-green/python.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "qoder": {
+      "icon": "icons-green/qoder.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "r": {
+      "icon": "icons-green/r.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "redis-cli": {
+      "icon": "icons-green/redis-cli.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "rg": {
+      "icon": "icons-green/rg.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "ruby": {
+      "icon": "icons-green/ruby.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "ruff": {
+      "icon": "icons-green/ruff.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "scala": {
+      "icon": "icons-green/scala.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "shell": {
+      "icon": "icons-green/shell.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "sqlite3": {
+      "icon": "icons-green/sqlite3.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "ssh": {
+      "icon": "icons-green/ssh.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "supabase": {
+      "icon": "icons-green/supabase.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "swift": {
+      "icon": "icons-green/swift.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "tauri": {
+      "icon": "icons-green/tauri.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "terraform": {
+      "icon": "icons-green/terraform.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "tmux": {
+      "icon": "icons-green/tmux.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "tsc": {
+      "icon": "icons-green/tsc.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "turbo": {
+      "icon": "icons-green/turbo.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "uv": {
+      "icon": "icons-green/uv.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "vercel": {
+      "icon": "icons-green/vercel.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "vim": {
+      "icon": "icons-green/vim.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "vite": {
+      "icon": "icons-green/vite.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "vitest": {
+      "icon": "icons-green/vitest.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "webpack": {
+      "icon": "icons-green/webpack.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "wrangler": {
+      "icon": "icons-green/wrangler.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "yarn": {
+      "icon": "icons-green/yarn.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    },
+    "zig": {
+      "icon": "icons-green/zig.svg",
+      "tint": true,
+      "tile": "#0f2a16",
+      "color": "#00ff41"
+    }
+  }
+}
