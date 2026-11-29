@@ -57,6 +57,7 @@
     "alt-_": "pane.split:down",
     "ctrl-shift-w": "pane.close",
     "ctrl-shift-q": "tab.close",
+    "ctrl-alt-q": "window.close",
     "ctrl-shift-z": "pane.zoom",
     "ctrl-shift-l": "layout.switch",
     "f2": "tab.rename",
