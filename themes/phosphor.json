@@ -12,7 +12,7 @@
     "#c77dff",
     "#00e5c7",
     "#a8c7b0",
-    "#3a5a44",
+    "#5f8a6b",
     "#ff6b81",
     "#7dff9a",
     "#ffd166",
@@ -28,11 +28,12 @@
     "canvas": "#020503",
     "surface": "#08120b",
     "border": "#12301b",
-    "muted": "#5f8a6b",
-    "dim": "#3a5a44",
-    "working": "#00ff41",
+    "muted": "#6fb582",
+    "dim": "#4f9a63",
+    "working": "#ffb000",
     "blocked": "#ff3860",
-    "done": "#00b3ff",
-    "idle": "#5f8a6b"
+    "done": "#00e5c7",
+    "idle": "#4f9a63",
+    "unknown": "#4f9a63"
   }
 }

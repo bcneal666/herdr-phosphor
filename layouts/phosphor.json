@@ -17,7 +17,7 @@
             "mod": "phosphor-chrome"
           },
           "size": {
-            "px": 46
+            "px": 34
           },
           "window_drag": true
         },
@@ -59,18 +59,12 @@
             }
           },
           "size": {
-            "px": 69
+            "px": 28
           }
         }
       ],
       "size": {
         "px": 240
-      },
-      "min": 44,
-      "max": 480,
-      "background": {
-        "image": "backgrounds/scanlines.png",
-        "fit": "cover"
       },
       "resizable": false,
       "border": {
@@ -125,7 +119,8 @@
                   },
                   "radius": 0,
                   "gap": 4,
-                  "lone": true
+                  "lone": true,
+                  "veil": 0.25
                 }
               }
             },
@@ -187,7 +182,8 @@
   ],
   "divider": {
     "width": 1,
-    "color": "border"
+    "color": "border",
+    "hover": "accent"
   },
   "titlebar": "none",
   "traffic_lights": [
@@ -198,5 +194,5 @@
   "font": "JetBrains Mono",
   "ui_font": "JetBrains Mono",
   "font_size": 14,
-  "terminal_opacity": 0.7
+  "terminal_opacity": 0.85
 }
