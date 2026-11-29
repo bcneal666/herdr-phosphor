@@ -20,3 +20,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 設定資料夾預設為 `~/.config/herdr-app`（Windows 為 `%USERPROFILE%\.config\herdr-app`），可用 `HERDR_APP_HOME` 覆寫。
 
 原有的 `keys.json` 會備份為 `keys.json.bak-<time>`。安裝後按 `ctrl-shift-l` 切換到 `phosphor` layout。
+
+## 🔤 字型
+
+terminal 字型為 `JetBrainsMono Nerd Font`（Regular／Medium／Bold，OFL 授權），隨 `mods/phosphor-chrome/fonts/` 一併安裝，Herdr 啟動時自動載入。Nerd Font 的圖示是單色向量，會跟著 ANSI 顏色走，不會像 Noto Color Emoji 縮小後糊掉。

@@ -191,7 +191,7 @@
     16
   ],
   "theme": "phosphor",
-  "font": "JetBrains Mono",
+  "font": "JetBrainsMono Nerd Font",
   "ui_font": "JetBrains Mono",
   "font_size": 14,
   "terminal_opacity": 0.85
