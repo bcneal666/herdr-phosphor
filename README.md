@@ -21,6 +21,8 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 原有的 `keys.json` 會備份為 `keys.json.bak-<time>`。安裝後按 `ctrl-shift-l` 切換到 `phosphor` layout。
 
+指定 machine 開新 space：`alt-shift-1/2/3…` 依側欄順序（1 = 本機，其餘 machine 依名稱排序）在該 machine 開新 space；未連線的 machine 不動作。`alt-1…9` 則是切換 space。
+
 ## 🔤 字型
 
 terminal 字型為 `JetBrainsMono Nerd Font`（Regular／Medium／Bold，OFL 授權），隨 `mods/phosphor-chrome/fonts/` 一併安裝，Herdr 啟動時自動載入。Nerd Font 的圖示是單色向量，會跟著 ANSI 顏色走，不會像 Noto Color Emoji 縮小後糊掉。

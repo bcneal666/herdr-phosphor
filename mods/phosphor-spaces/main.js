@@ -5,7 +5,7 @@
 
 import { View, div, svg } from "gpui-kit";
 import { v_flex, h_flex, ScrollHandle } from "gpui-base";
-import { spaces, machines, panes, run, openOverlay, exec, hc, theme, shared, setShared, watchFolder, window, layout } from "herdr";
+import { spaces, machines, panes, run, openOverlay, exec, hc, theme, shared, setShared, watchFolder, window, layout, nextCommand } from "herdr";
 
 function find(node, id) {
   if (node?.id === id) return node;
@@ -106,6 +106,23 @@ export default class Spaces extends View {
     cx.timer.every(15000, cx => this.refreshMachines(cx));
     // Refresh only when the refs could have changed (see `due`).
     cx.timer.every(250, (cx) => this.checkNew(cx));
+    // keys.json: "alt-shift-2": "phosphor-spaces.new-2" opens a space on the 2nd machine group.
+    cx.spawn(async () => {
+      for (;;) {
+        const m = /^new-([0-9]+)$/.exec(await nextCommand());
+        if (m) this.newOn(Number(m[1]) - 1);
+      }
+    });
+  }
+
+  // New space on the nth machine group, numbered as the sidebar lists them (this computer first).
+  // A machine that isn't connected is skipped without renumbering the rest.
+  newOn(i) {
+    const remote = [...new Set([...spaces().map(s => s.machine).filter(Boolean), ...this.machines.map(m => m.name), ...Object.keys(this.reconnecting)])].sort();
+    const name = [null, ...remote][i];
+    if (name === undefined) return;
+    if (name && this.machines.find(k => k.name === name)?.state !== "connected") return;
+    run("space.new", { machine: name ?? "" });
   }
 
   checkNew(cx) {
